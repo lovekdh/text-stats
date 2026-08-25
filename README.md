@@ -10,7 +10,7 @@ python textstats.py path/to/file.txt
 
 It prints the number of lines, words, and characters in the file.
 
-## Runing tests
+## Running tests
 
 ```bash
 python -m pytest tests/
