@@ -13,3 +13,10 @@ def test_single_word():
     assert stats["lines"] == 1
     assert stats["words"] == 1
     assert stats["chars"] == 5
+
+
+def test_empty_text():
+    stats = compute_stats("")
+    assert stats["lines"] == 0
+    assert stats["words"] == 0
+    assert stats["chars"] == 0
